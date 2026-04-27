@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Список задач</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Kurale&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="container">
+    <h1>Список задач</h1>
+    
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Добавить новую задачу...">
+      <button id="addBtn">Добавить задачу</button>
+    </div>
+    
+    <div class="filter-group">
+      <button data-filter="all" class="active">Все задачи</button>
+      <button data-filter="active">Активные</button>
+      <button data-filter="completed">Завершенные</button>
+    </div>
+    
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="lab2.js"></script>
+</body>
+</html>
